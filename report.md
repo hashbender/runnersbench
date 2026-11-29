@@ -13,10 +13,5 @@ Benchmark version 5. 6 samples from 1 workflow run(s). Benchmark values are medi
 
 | Provider | Label | Queue (s) | Package install (s) | CPU 1 thread (events/s) | CPU all threads (events/s) | Memory (MiB/s) | Seq read (MB/s) | Seq write (MB/s) | 4k rand read (IOPS) | 4k rand write (IOPS) | fsync writes (/s) | Download (MB/s) | Cache save 1 GB (s) | Cache restore 1 GB (s) | Docker build, no cache (s) | Docker build, cached (s) | Redis build (s) | $ per Redis build |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| luxor | `luxor-macos-26-small` | 26.0 (26.0 to 27.0) | 5.4 (4.6 to 5.4) | – | – | 30,494 (30,407 to 33,830) | 13,659 (12,779 to 17,061) | 12,029 (11,204 to 14,690) | **98,304 (96,639 to 132,945)** | 58,845 (57,825 to 76,436) | – | 465 (365 to 563) | **4.0 (3.9 to 4.2)** | 2.8 (2.8 to 2.9) | – | – | **19.9 (18.1 to 20.1)** | $0.0267 ($0.0253 to $0.0280) |
-| luxor | `luxor-ubuntu-medium-4c-8g` | **6.0 (6.0 to 7.0)** | **5.1 (5.0 to 5.1)** | 6,899 (6,878 to 6,904) | 26,804 (26,799 to 26,833) | **42,504 (42,490 to 42,630)** | **19,136 (17,965 to 23,886)** | **15,392 (15,101 to 19,853)** | 96,020 (80,280 to 99,682) | **111,380 (105,475 to 115,941)** | 25,881 (23,273 to 26,513) | **502 (129 to 529)** | 4.2 (4.0 to 4.2) | **1.6 (1.4 to 1.6)** | 11.5 (11.3 to 13.3) | 4.9 | 23.6 (23.5 to 23.6) | **$0.0032** |
-
-## Errors
-
-- `luxor-ubuntu-medium-4c-8g` docker: the cached build didn't reuse the npm ci layer
-- `luxor-ubuntu-medium-4c-8g` docker: the cached build didn't reuse the npm ci layer
+| luxor | `luxor-macos-26-small` | 28.0 (26.0 to 28.0) | 5.7 (5.3 to 5.8) | – | – | 29,807 (29,804 to 33,683) | 13,531 (12,628 to 16,871) | **11,860 (11,275 to 14,706)** | 97,777 (96,847 to 133,107) | 59,214 (58,718 to 77,142) | – | 313 (149 to 361) | **3.3 (2.5 to 3.4)** | 2.6 (2.5 to 3.1) | – | – | **19.7 (18.3 to 20.2)** | $0.0267 ($0.0253 to $0.0280) |
+| luxor | `luxor-ubuntu-medium-4c-8g` | **7.0 (6.0 to 7.0)** | **5.6 (5.6 to 5.6)** | 6,818 (6,807 to 6,935) | 26,607 (26,534 to 26,918) | **42,146 (41,862 to 42,428)** | **37,369 (30,938 to 38,787)** | 3,689 (3,684 to 3,739) | **672,895 (660,168 to 682,483)** | **651,497 (561,389 to 670,708)** | 32,825 (27,147 to 37,111) | **739 (619 to 837)** | 3.4 (2.9 to 3.5) | **1.7 (1.6 to 2.1)** | 11.0 (10.9 to 11.1) | 4.9 (4.8 to 5.0) | 23.8 (23.7 to 23.8) | **$0.0032** |

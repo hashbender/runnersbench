@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-28T07:08:08.724363+00:00",
+ "generated_at": "2026-11-29T15:16:47.867633+00:00",
  "sample_count": 6,
  "benchmark_versions": [
   5
  ],
  "runs": [
   {
-   "run_id": "46119501692",
-   "url": "https://github.com/hashbender/runnersbench/actions/runs/46119501692"
+   "run_id": "46277172267",
+   "url": "https://github.com/hashbender/runnersbench/actions/runs/46277172267"
   }
  ],
  "metrics": [
@@ -121,73 +121,73 @@
    ],
    "network": "AS19538 Luxor",
    "medians": {
-    "queue": 26.0,
-    "apt_install": 5.39723833299999,
+    "queue": 28.0,
+    "apt_install": 5.66849345899999,
     "cpu_single": null,
     "cpu_multi": null,
-    "memory": 30494.43,
-    "seq_read": 13658.749158,
-    "seq_write": 12028.848411,
-    "rand_read": 98304.246384,
-    "rand_write": 58845.076995,
+    "memory": 29807.02,
+    "seq_read": 13530.621713,
+    "seq_write": 11859.722392,
+    "rand_read": 97776.881541,
+    "rand_write": 59214.385708,
     "fsync": null,
-    "download": 465.31431727604996,
-    "cache_save": 4.005343914031982,
-    "cache_restore": 2.7573459148406982,
+    "download": 313.38005119359315,
+    "cache_save": 3.311774969100952,
+    "cache_restore": 2.633535146713257,
     "docker_cold": null,
     "docker_cached": null,
-    "redis_build": 19.943523166000034,
+    "redis_build": 19.71556445799996,
     "redis_cost": 0.02666666666666667
    },
    "ranges": {
     "queue": [
      26.0,
-     27.0
+     28.0
     ],
     "apt_install": [
-     4.557890041999997,
-     5.417257208000024
+     5.3429497500000025,
+     5.818203208000028
     ],
     "cpu_single": null,
     "cpu_multi": null,
     "memory": [
-     30407.12,
-     33830.34
+     29803.59,
+     33683.1
     ],
     "seq_read": [
-     12779.262242,
-     17061.01165
+     12628.277363,
+     16871.232046
     ],
     "seq_write": [
-     11203.916777,
-     14690.47916
+     11275.354993,
+     14705.92715
     ],
     "rand_read": [
-     96639.490701,
-     132944.870342
+     96846.810213,
+     133106.79288
     ],
     "rand_write": [
-     57825.411639,
-     76435.637624
+     58717.818812,
+     77141.790547
     ],
     "fsync": null,
     "download": [
-     364.6456917729267,
-     562.8096640328741
+     148.61237284439784,
+     360.57009729429393
     ],
     "cache_save": [
-     3.8681740760803223,
-     4.234673023223877
+     2.524662971496582,
+     3.3883750438690186
     ],
     "cache_restore": [
-     2.756824254989624,
-     2.9463441371917725
+     2.4998061656951904,
+     3.0689961910247803
     ],
     "docker_cold": null,
     "docker_cached": null,
     "redis_build": [
-     18.136339291000013,
-     20.090449500000034
+     18.265034833000016,
+     20.175482375
     ],
     "redis_cost": [
      0.025333333333333333,
@@ -195,8 +195,8 @@
     ]
    },
    "sample_count": 3,
-   "measured_at": "2026-11-28T07:05:29.171080+00:00",
-   "run_url": "https://github.com/hashbender/runnersbench/actions/runs/46119501692"
+   "measured_at": "2026-11-29T15:14:13.108278+00:00",
+   "run_url": "https://github.com/hashbender/runnersbench/actions/runs/46277172267"
   },
   {
    "provider": "luxor",
@@ -221,22 +221,22 @@
    ],
    "network": "AS19538 Luxor",
    "medians": {
-    "queue": 6.0,
-    "apt_install": 5.112358861000001,
-    "cpu_single": 6898.92,
-    "cpu_multi": 26804.24,
-    "memory": 42504.46,
-    "seq_read": 19136.354724,
-    "seq_write": 15391.580239,
-    "rand_read": 96019.732018,
-    "rand_write": 111380.374642,
-    "fsync": 25881.411859,
-    "download": 502.4300562245147,
-    "cache_save": 4.2086265087127686,
-    "cache_restore": 1.6069369316101074,
-    "docker_cold": 11.528159439,
-    "docker_cached": 4.939660131999998,
-    "redis_build": 23.557914485999987,
+    "queue": 7.0,
+    "apt_install": 5.579254687999999,
+    "cpu_single": 6817.5,
+    "cpu_multi": 26607.25,
+    "memory": 42146.5,
+    "seq_read": 37368.547688,
+    "seq_write": 3688.779255,
+    "rand_read": 672895.206986,
+    "rand_write": 651496.633558,
+    "fsync": 32825.317468,
+    "download": 739.203216667043,
+    "cache_save": 3.421388864517212,
+    "cache_restore": 1.6550791263580322,
+    "docker_cold": 11.031220845,
+    "docker_cached": 4.879048426000001,
+    "redis_build": 23.765323025000015,
     "redis_cost": 0.0032
    },
    "ranges": {
@@ -245,61 +245,64 @@
      7.0
     ],
     "apt_install": [
-     5.029757548000003,
-     5.132384708
+     5.554874552000001,
+     5.6068557240000025
     ],
     "cpu_single": [
-     6878.4,
-     6904.36
+     6806.57,
+     6934.6
     ],
     "cpu_multi": [
-     26799.22,
-     26833.11
+     26534.32,
+     26918.23
     ],
     "memory": [
-     42489.57,
-     42630.04
+     41861.62,
+     42428.06
     ],
     "seq_read": [
-     17964.614207,
-     23885.598052
+     30937.640377,
+     38787.176441
     ],
     "seq_write": [
-     15100.514945,
-     19853.323194
+     3684.027295,
+     3739.02425
     ],
     "rand_read": [
-     80279.981335,
-     99682.421172
+     660168.388774,
+     682482.634491
     ],
     "rand_write": [
-     105475.301647,
-     115940.737284
+     561389.174055,
+     670708.486101
     ],
     "fsync": [
-     23273.472653,
-     26513.448655
+     27147.485251,
+     37111.288871
     ],
     "download": [
-     128.54073691252992,
-     528.856866833595
+     619.1682757503411,
+     836.6655736049413
     ],
     "cache_save": [
-     4.0012452602386475,
-     4.222231388092041
+     2.946782350540161,
+     3.5018107891082764
     ],
     "cache_restore": [
-     1.4413702487945557,
-     1.6263329982757568
+     1.634021520614624,
+     2.0829575061798096
     ],
     "docker_cold": [
-     11.298589533,
-     13.307105110999998
+     10.89748523,
+     11.079763935999999
     ],
-    "docker_cached": null,
+    "docker_cached": [
+     4.826211844000001,
+     5.037133969000001
+    ],
     "redis_build": [
-     23.493694715000004,
-     23.568491299999977
+     23.666368016999996,
+     23.811905209000003
     ],
     "redis_cost": [
      0.0032,
@@ -307,27 +310,14 @@
     ]
    },
    "sample_count": 3,
-   "measured_at": "2026-11-28T07:05:01.973674+00:00",
-   "run_url": "https://github.com/hashbender/runnersbench/actions/runs/46119501692"
+   "measured_at": "2026-11-29T15:13:45.932942+00:00",
+   "run_url": "https://github.com/hashbender/runnersbench/actions/runs/46277172267"
   }
  ],
  "colors": {
   "luxor": "#2f4b7c"
  },
- "errors": [
-  {
-   "label": "luxor-ubuntu-medium-4c-8g",
-   "run_id": "46119501692",
-   "benchmark": "docker",
-   "error": "the cached build didn't reuse the npm ci layer"
-  },
-  {
-   "label": "luxor-ubuntu-medium-4c-8g",
-   "run_id": "46119501692",
-   "benchmark": "docker",
-   "error": "the cached build didn't reuse the npm ci layer"
-  }
- ],
+ "errors": [],
  "compliance": {
   "avrea": {
    "soc2": "Type II",
