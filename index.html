@@ -52,7 +52,7 @@
     "name": "Daniel Lockyer",
     "url": "https://x.com/daniellockyer"
    },
-   "dateModified": "2026-12-01T15:32:18.684943+00:00",
+   "dateModified": "2026-12-01T15:37:52.567779+00:00",
    "isAccessibleForFree": true,
    "sameAs": "https://github.com/lockyer-labs/runnersbench",
    "keywords": [
@@ -107,7 +107,7 @@
      "name": "Which GitHub Actions runner is the fastest?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "On Linux x64, Luxor built Redis fastest, in 23.1 s. On macOS, Luxor built Redis fastest, in 20.0 s. Build time is the median of three runs of make -j on the Redis source."
+      "text": "On Linux x64, Luxor built Redis fastest, in 23.0 s. On macOS, Luxor built Redis fastest, in 19.7 s. Build time is the median of three runs of make -j on the Redis source."
      }
     },
     {
@@ -115,7 +115,7 @@
      "name": "Which GitHub Actions runner is the cheapest?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "On Linux x64, Luxor was the cheapest pay-as-you-go runner at $0.0032 per Redis build, against $0.0032 for Luxor. On macOS, Luxor was the cheapest pay-as-you-go runner at $0.0280 per Redis build, against $0.0280 for Luxor. Costs use each provider's list price and how it rounds a job's duration; providers that need a plan or charge other fees are listed but not ranked cheapest."
+      "text": "On Linux x64, Luxor was the cheapest pay-as-you-go runner at $0.0031 per Redis build, against $0.0031 for Luxor. On macOS, Luxor was the cheapest pay-as-you-go runner at $0.0267 per Redis build, against $0.0267 for Luxor. Costs use each provider's list price and how it rounds a job's duration; providers that need a plan or charge other fees are listed but not ranked cheapest."
      }
     },
     {
@@ -150,8 +150,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="style.css?v=46679495920">
-  <script src="app.js?v=46679495920" defer></script>
+  <link rel="stylesheet" href="style.css?v=46680631281">
+  <script src="app.js?v=46680631281" defer></script>
 </head>
 <body>
   <header class="hero">
@@ -217,8 +217,8 @@
     <section id="questions">
       <h2>Questions</h2>
       <div class="faq">
-        <div><h3>Which GitHub Actions runner is the fastest?</h3><p>On Linux x64, Luxor built Redis fastest, in 23.1 s. On macOS, Luxor built Redis fastest, in 20.0 s. Build time is the median of three runs of make -j on the Redis source.</p></div>
-        <div><h3>Which GitHub Actions runner is the cheapest?</h3><p>On Linux x64, Luxor was the cheapest pay-as-you-go runner at $0.0032 per Redis build, against $0.0032 for Luxor. On macOS, Luxor was the cheapest pay-as-you-go runner at $0.0280 per Redis build, against $0.0280 for Luxor. Costs use each provider&#x27;s list price and how it rounds a job&#x27;s duration; providers that need a plan or charge other fees are listed but not ranked cheapest.</p></div>
+        <div><h3>Which GitHub Actions runner is the fastest?</h3><p>On Linux x64, Luxor built Redis fastest, in 23.0 s. On macOS, Luxor built Redis fastest, in 19.7 s. Build time is the median of three runs of make -j on the Redis source.</p></div>
+        <div><h3>Which GitHub Actions runner is the cheapest?</h3><p>On Linux x64, Luxor was the cheapest pay-as-you-go runner at $0.0031 per Redis build, against $0.0031 for Luxor. On macOS, Luxor was the cheapest pay-as-you-go runner at $0.0267 per Redis build, against $0.0267 for Luxor. Costs use each provider&#x27;s list price and how it rounds a job&#x27;s duration; providers that need a plan or charge other fees are listed but not ranked cheapest.</p></div>
         <div><h3>Which runner providers are compared?</h3><p>Linux x64: Luxor. macOS: Luxor. Linux runners are each provider&#x27;s 4 vCPU size on Ubuntu 24.04; Macs are each provider&#x27;s smallest Apple Silicon size on macOS 26.</p></div>
         <div><h3>How are the runners benchmarked?</h3><p>Every runner runs the same script at the same moment, three times: sysbench CPU and memory tests after a warm-up, fio sequential, 4k random and fsync disk tests, a 10-second sustained download test, package installs, a 1 GB actions/cache save and restore, a cold and a cached Docker build, and a Redis build. Queue time comes from the GitHub API. The site shows each metric&#x27;s median and the spread across runs.</p></div>
         <div><h3>How often are the results updated?</h3><p>The benchmark runs weekly on GitHub Actions and the code is open source. These results were updated on 1 December 2026, covering 1 providers.</p></div>
